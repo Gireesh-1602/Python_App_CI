@@ -24,6 +24,6 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Deploy to localhost
-        run: python deploy.py
+        run: python3 deploy.py
         env:
           RUNNER_TRACKING_ID: "" # stops the runner killing the app after the job
