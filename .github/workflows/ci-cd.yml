@@ -2,8 +2,7 @@ name: CI-CD Localhost
 
 on:
   push:
-    branches: [main]
-    branches: [feature/logon]
+    branches: [main, feature/logon]
   pull_request:
     branches: [main]
   workflow_dispatch:
