@@ -20,4 +20,5 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
+     # Start the HTTP server on localhost (127.0.0.1) at port 8000
     HTTPServer(("127.0.0.1", 8000), Handler).serve_forever()
