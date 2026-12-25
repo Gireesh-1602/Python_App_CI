@@ -3,10 +3,9 @@ name: CI-CD Localhost
 on:
   push:
     branches: [main]
+    branches: [feature/logon]
   pull_request:
     branches: [main]
-  push:
-    branches: [feature/logon]
   workflow_dispatch:
 
 jobs:
